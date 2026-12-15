@@ -3,12 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <title>Kitchen Display</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Lora:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: sans-serif; margin: 0; padding: 16px; background: #f5f5f5; }
-    #banner { display: none; background: #c62828; color: #fff; padding: 12px; font-weight: bold; margin-bottom: 12px; }
-    .card { background: #fff; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
-    .card h2 { margin: 0 0 4px; }
-    button { margin-right: 8px; padding: 8px 12px; }
+    :root {
+      --wine: #3B010B;
+      --black: #0D0D0D;
+      --gold: #C28D39;
+      --espresso: #362822;
+      --champagne: #EFE5D2;
+    }
+    body {
+      font-family: 'Lora', Georgia, serif;
+      margin: 0;
+      padding: 24px;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #4a0613 0%, var(--wine) 60%, #2a0008 100%);
+      color: var(--champagne);
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+      font-size: 40px;
+      margin: 0 0 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(194, 141, 57, 0.4);
+    }
+    #banner {
+      display: none;
+      background: #c62828;
+      color: #fff;
+      border: 1px solid #ff8a80;
+      border-radius: 8px;
+      padding: 12px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    .card {
+      background: var(--espresso);
+      border: 1px solid rgba(194, 141, 57, 0.35);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+      font-size: 18px;
+    }
+    .card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--gold);
+      font-size: 32px;
+      margin: 0 0 4px;
+    }
+    .card ul {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+    }
+    button {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background: var(--gold);
+      color: var(--black);
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      margin-right: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+    button:disabled {
+      background: var(--black);
+      color: rgba(239, 229, 210, 0.3);
+      border-color: rgba(194, 141, 57, 0.2);
+      cursor: not-allowed;
+    }
   </style>
 </head>
 <body>
