@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:3001"; // ONE place to change at the meetup
+const BASE_URL = "http://" + window.location.hostname + ":8000";
 const POLL_MS = 3000;
 
 async function api(path, method = "GET") {
